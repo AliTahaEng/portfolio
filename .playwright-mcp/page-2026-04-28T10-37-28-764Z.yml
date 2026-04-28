@@ -1,0 +1,537 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - link "Skip to content" [ref=e5] [cursor=pointer]:
+      - /url: "#about"
+    - button "Scroll to top" [ref=e6] [cursor=pointer]: Ali Taha Ibrahim
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - button "Navigate to About" [ref=e9] [cursor=pointer]: About
+      - listitem [ref=e10]:
+        - button "Navigate to Skills" [ref=e11] [cursor=pointer]: Skills
+      - listitem [ref=e12]:
+        - button "Navigate to Projects" [ref=e13] [cursor=pointer]: Projects
+      - listitem [ref=e14]:
+        - button "Navigate to Experience" [ref=e15] [cursor=pointer]: Experience
+      - listitem [ref=e16]:
+        - button "Navigate to Contact" [ref=e17] [cursor=pointer]: Contact
+  - main [ref=e18]:
+    - generic [ref=e19]:
+      - generic:
+        - generic [ref=e24]: Available for opportunities
+        - heading "Ali Taha Ibrahim" [level=1]
+        - paragraph: AI Engineer · Full-Stack · MLOps · Multi-Agent Systems
+        - paragraph:
+          - img
+          - text: Alexandria, Egypt
+        - generic:
+          - generic: LangGraph
+          - generic: Graph RAG
+          - generic: Multi-Agent
+          - generic: MLOps
+          - generic: Next.js 14
+          - generic: Knowledge Graphs
+        - generic [ref=e26]:
+          - button "View Projects" [ref=e27] [cursor=pointer]
+          - button "Get in Touch" [ref=e28] [cursor=pointer]
+        - generic [ref=e29]:
+          - link "GitHub" [ref=e30] [cursor=pointer]:
+            - /url: https://github.com/AliTahaEng
+            - img [ref=e31]
+          - link "LinkedIn" [ref=e34] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/ali-taha-5841b2285/
+            - img [ref=e35]
+          - link "Email" [ref=e39] [cursor=pointer]:
+            - /url: mailto:alitahaibrahim515@gmail.com
+            - img [ref=e40]
+        - button "Scroll to about" [ref=e43] [cursor=pointer]:
+          - img [ref=e45]
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - paragraph [ref=e51]: About Me
+        - heading "The Engineer Behind the Code" [level=2] [ref=e52]
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - paragraph [ref=e56]: AI Engineer with 2+ years shipping production-grade agentic systems and MLOps platforms across medical, industrial and conversational domains. Specialized in advanced RAG architectures (Graph RAG, CRAG, Self-RAG) and LangGraph-orchestrated multi-agent workflows backed by Neo4j knowledge graphs and event-driven Kafka pipelines. Equally fluent across the full stack — delivering Next.js 14, Expo React Native and FastAPI systems end-to-end with full observability.
+          - generic [ref=e57]:
+            - generic [ref=e59]:
+              - generic [ref=e60]: 0+
+              - generic [ref=e61]: Years Experience
+            - generic [ref=e63]:
+              - generic [ref=e64]: 0+
+              - generic [ref=e65]: Microservices Shipped
+            - generic [ref=e67]:
+              - generic [ref=e68]: 0+
+              - generic [ref=e69]: Production Projects
+            - generic [ref=e71]:
+              - generic [ref=e72]: "0"
+              - generic [ref=e73]: IEEE Publication
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - img [ref=e77]
+            - generic [ref=e89]:
+              - heading "LangGraph Multi-Agent Systems" [level=3] [ref=e90]
+              - paragraph [ref=e91]: 13-node agent graphs with conditional routing, CRAG / Self-RAG retry loops, human-in-the-loop interrupts, and parallel execution branches across LangGraph and AutoGen.
+          - generic [ref=e92]:
+            - img [ref=e94]
+            - generic [ref=e98]:
+              - heading "Graph RAG & Knowledge Graphs" [level=3] [ref=e99]
+              - paragraph [ref=e100]: Neo4j-backed retrieval combining hybrid BM25 + BGE-M3 dense search with cross-encoder reranking via Reciprocal Rank Fusion — citation-backed answers in regulated domains.
+          - generic [ref=e101]:
+            - img [ref=e103]
+            - generic [ref=e106]:
+              - heading "Production MLOps & Observability" [level=3] [ref=e107]
+              - paragraph [ref=e108]: End-to-end pipelines on MLflow + Triton + Kafka, with a unified Prometheus / Grafana / Loki / Tempo stack across 13+ microservices and immutable PostgreSQL audit trails.
+    - generic [ref=e111]:
+      - generic [ref=e112]:
+        - paragraph [ref=e113]: Technical Skills
+        - heading "Skills & Expertise" [level=2] [ref=e114]
+        - paragraph [ref=e115]: Click a category to explore the technologies within
+      - generic [ref=e119]:
+        - tablist "Skill categories" [ref=e120]:
+          - generic [ref=e121]: Categories
+          - tab "ML & AI 10 skills" [selected] [ref=e122] [cursor=pointer]:
+            - img [ref=e125]
+            - generic [ref=e133]:
+              - generic [ref=e134]: ML & AI
+              - generic [ref=e135]: 10 skills
+          - tab "Frameworks 10 skills" [ref=e136] [cursor=pointer]:
+            - img [ref=e138]
+            - generic [ref=e142]:
+              - generic [ref=e143]: Frameworks
+              - generic [ref=e144]: 10 skills
+          - tab "MLOps 10 skills" [ref=e145] [cursor=pointer]:
+            - img [ref=e147]
+            - generic [ref=e150]:
+              - generic [ref=e151]: MLOps
+              - generic [ref=e152]: 10 skills
+          - tab "Languages 7 skills" [ref=e153] [cursor=pointer]:
+            - img [ref=e155]
+            - generic [ref=e159]:
+              - generic [ref=e160]: Languages
+              - generic [ref=e161]: 7 skills
+          - tab "Web & Mobile 9 skills" [ref=e162] [cursor=pointer]:
+            - img [ref=e164]
+            - generic [ref=e167]:
+              - generic [ref=e168]: Web & Mobile
+              - generic [ref=e169]: 9 skills
+          - tab "Data & Cloud 9 skills" [ref=e170] [cursor=pointer]:
+            - img [ref=e172]
+            - generic [ref=e176]:
+              - generic [ref=e177]: Data & Cloud
+              - generic [ref=e178]: 9 skills
+        - tabpanel "ML & AI 10 skills" [ref=e180]:
+          - generic [ref=e181]:
+            - img [ref=e183]
+            - generic [ref=e191]:
+              - heading "ML & AI" [level=3] [ref=e192]
+              - paragraph [ref=e193]: Agentic systems, advanced RAG architectures, and intelligent applications
+          - generic [ref=e195]:
+            - img [ref=e197]
+            - generic [ref=e203]: Agentic Systems
+          - generic [ref=e206]:
+            - img [ref=e208]
+            - generic [ref=e214]: Multi-Agent
+          - generic [ref=e217]:
+            - img [ref=e219]
+            - generic [ref=e229]: Graph RAG
+          - generic [ref=e232]:
+            - img [ref=e234]
+            - generic [ref=e239]: CRAG / Self-RAG
+          - generic [ref=e242]:
+            - img [ref=e244]
+            - generic [ref=e256]: Knowledge Graphs
+          - generic [ref=e259]:
+            - img [ref=e261]
+            - generic [ref=e265]: Hybrid Search
+          - generic [ref=e268]:
+            - img [ref=e270]
+            - generic [ref=e274]: LLMs
+          - generic [ref=e277]:
+            - img [ref=e279]
+            - generic [ref=e281]: Prompt Engineering
+          - generic [ref=e284]:
+            - img [ref=e286]
+            - generic [ref=e289]: NLP
+          - generic [ref=e292]:
+            - img [ref=e294]
+            - generic [ref=e298]: Computer Vision
+    - generic [ref=e302]:
+      - generic [ref=e303]:
+        - paragraph [ref=e304]: Portfolio
+        - heading "Projects" [level=2] [ref=e305]
+        - paragraph [ref=e306]: Production-grade AI systems and full-stack applications — each one solving real-world problems.
+      - generic [ref=e307]:
+        - generic [ref=e309]:
+          - generic [ref=e310]:
+            - img [ref=e311]
+            - generic [ref=e313]: Featured
+          - generic [ref=e314]: "01"
+          - heading "MAIS — Medical Autonomous Intelligence System" [level=3] [ref=e315]
+          - paragraph [ref=e316]: A clinical decision-support platform with knowledge-graph reasoning, hybrid retrieval and tiered safety controls. 13-node LangGraph agent graph with CRAG/Self-RAG loops, hybrid BM25 + BGE-M3 + cross-encoder retrieval over a Neo4j medical knowledge graph, and a 3-tier safety classifier with immutable audit trail.
+          - generic [ref=e317]:
+            - generic [ref=e318]: LangGraph
+            - generic [ref=e319]: Anthropic Claude
+            - generic [ref=e320]: FastAPI
+            - generic [ref=e321]: Next.js 14
+            - generic [ref=e322]: Neo4j
+            - generic [ref=e323]: LanceDB
+            - generic [ref=e324]: PostgreSQL
+            - generic [ref=e325]: BGE-M3
+            - generic [ref=e326]: Cross-Encoder
+            - generic [ref=e327]: Tavily
+            - generic [ref=e328]: Docker
+            - generic [ref=e329]: LangSmith
+            - generic [ref=e330]: FHIR R4
+          - generic [ref=e331]:
+            - link "MAIS — Medical Autonomous Intelligence System on GitHub" [ref=e332] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/LangGraph
+              - img [ref=e333]
+              - text: GitHub
+            - link "Details" [ref=e336] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e337]
+              - text: Details
+        - generic [ref=e342]:
+          - generic [ref=e343]:
+            - img [ref=e344]
+            - generic [ref=e346]: Featured
+          - generic [ref=e347]: "02"
+          - heading "FactoryMind — Industrial Defect Detection MLOps Platform" [level=3] [ref=e348]
+          - paragraph [ref=e349]: Production-grade industrial inspection platform streaming live camera feeds through a 3-model CV ensemble (YOLOv8 + ViT + EfficientAD) across 13 microservices. Event-driven Kafka pipeline (Avro / Schema Registry), MLflow registry on S3 / LocalStack, full Prometheus / Grafana / Loki / Tempo observability stack.
+          - generic [ref=e350]:
+            - generic [ref=e351]: YOLOv8
+            - generic [ref=e352]: ViT
+            - generic [ref=e353]: EfficientAD
+            - generic [ref=e354]: Kafka
+            - generic [ref=e355]: Avro
+            - generic [ref=e356]: FastAPI
+            - generic [ref=e357]: SQLAlchemy
+            - generic [ref=e358]: PostgreSQL
+            - generic [ref=e359]: Redis
+            - generic [ref=e360]: MLflow
+            - generic [ref=e361]: Prometheus
+            - generic [ref=e362]: Grafana
+            - generic [ref=e363]: Next.js 14
+            - generic [ref=e364]: Triton
+            - generic [ref=e365]: Docker
+          - generic [ref=e366]:
+            - link "FactoryMind — Industrial Defect Detection MLOps Platform on GitHub" [ref=e367] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/factorymind
+              - img [ref=e368]
+              - text: GitHub
+            - link "Details" [ref=e371] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e372]
+              - text: Details
+        - generic [ref=e377]:
+          - generic [ref=e378]:
+            - img [ref=e379]
+            - generic [ref=e381]: Featured
+          - generic [ref=e382]: "03"
+          - heading "Tutor Marketplace — Production Full-Stack Platform" [level=3] [ref=e383]
+          - paragraph [ref=e384]: "Multi-platform tutor marketplace for Qatar — Turborepo monorepo with Next.js 14 web/admin apps and Expo React Native mobile. Server-enforced 6-state booking machine via Deno Edge Function, full Stripe Connect lifecycle (manual-capture, 85/15 split, policy-based refunds), and enterprise patterns: circuit breaker, idempotency keys, immutable audit trail, Sentry monitoring, Upstash Redis rate-limiting."
+          - generic [ref=e385]:
+            - generic [ref=e386]: Next.js 14
+            - generic [ref=e387]: Expo
+            - generic [ref=e388]: TypeScript
+            - generic [ref=e389]: Supabase
+            - generic [ref=e390]: Deno
+            - generic [ref=e391]: Stripe
+            - generic [ref=e392]: PostgreSQL
+            - generic [ref=e393]: TailwindCSS
+            - generic [ref=e394]: Turborepo
+            - generic [ref=e395]: Sentry
+            - generic [ref=e396]: Upstash
+            - generic [ref=e397]: Vitest
+          - generic [ref=e398]:
+            - link "Tutor Marketplace — Production Full-Stack Platform on GitHub" [ref=e399] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/tutor-marketplace
+              - img [ref=e400]
+              - text: GitHub
+            - link "Details" [ref=e403] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e404]
+              - text: Details
+        - generic [ref=e409]:
+          - generic [ref=e410]: "04"
+          - heading "Real-Time Speech-to-Speech Conversational AI" [level=3] [ref=e411]
+          - paragraph [ref=e412]: Full STT → LLM → TTS streaming voice platform deployed as an intelligent restaurant receptionist over web (WebSocket) and phone (Twilio). Whisper large-v3 on Triton, Silero VAD with AGC and barge-in detection, AutoGen multi-agent orchestration, pluggable TTS layer (Kokoro, Qwen3-TTS) with sentence-level streaming.
+          - generic [ref=e413]:
+            - generic [ref=e414]: Python
+            - generic [ref=e415]: FastAPI
+            - generic [ref=e416]: WebSocket
+            - generic [ref=e417]: Twilio
+            - generic [ref=e418]: AutoGen
+            - generic [ref=e419]: Azure OpenAI
+            - generic [ref=e420]: Whisper
+            - generic [ref=e421]: Silero VAD
+            - generic [ref=e422]: PyTorch
+            - generic [ref=e423]: Web Audio API
+            - generic [ref=e424]: Docker
+          - generic [ref=e425]:
+            - link "Real-Time Speech-to-Speech Conversational AI on GitHub" [ref=e426] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/Speech-To-Speech
+              - img [ref=e427]
+              - text: GitHub
+            - link "Details" [ref=e430] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e431]
+              - text: Details
+        - generic [ref=e436]:
+          - generic [ref=e437]: "05"
+          - heading "Multi-Agent AI Platform (SuperHero)" [level=3] [ref=e438]
+          - paragraph [ref=e439]: Full-stack AI orchestration where users describe a task and 8 specialized agents autonomously execute it end-to-end. LLM intent classification, real-time WebSocket streaming, document generation, multimodal file attachments, and live code execution.
+          - generic [ref=e440]:
+            - generic [ref=e441]: Python
+            - generic [ref=e442]: FastAPI
+            - generic [ref=e443]: AutoGen
+            - generic [ref=e444]: Azure OpenAI
+            - generic [ref=e445]: React
+            - generic [ref=e446]: TypeScript
+            - generic [ref=e447]: PostgreSQL
+            - generic [ref=e448]: Redis
+            - generic [ref=e449]: Docker
+          - generic [ref=e450]:
+            - link "Multi-Agent AI Platform (SuperHero) on GitHub" [ref=e451] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/AI-Platform
+              - img [ref=e452]
+              - text: GitHub
+            - link "Details" [ref=e455] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e456]
+              - text: Details
+        - generic [ref=e461]:
+          - generic [ref=e462]: "06"
+          - heading "WhatsApp Multi-Agent AI Chatbot" [level=3] [ref=e463]
+          - paragraph [ref=e464]: Dual-layer architecture — Node.js drives WhatsApp via whatsapp-web.js over an STDIO bridge; Python AutoGen hosts 4 specialized agents (Customer Support, Tech Support, Research, Scheduler). Full admin-control surface via WhatsApp commands plus an Express.js dashboard with real-time analytics.
+          - generic [ref=e465]:
+            - generic [ref=e466]: Node.js
+            - generic [ref=e467]: Python
+            - generic [ref=e468]: AutoGen
+            - generic [ref=e469]: Azure OpenAI
+            - generic [ref=e470]: WhatsApp Web.js
+            - generic [ref=e471]: Express.js
+            - generic [ref=e472]: PostgreSQL
+            - generic [ref=e473]: SQLite
+          - generic [ref=e474]:
+            - link "WhatsApp Multi-Agent AI Chatbot on GitHub" [ref=e475] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/WhatsApp-Chatbot
+              - img [ref=e476]
+              - text: GitHub
+            - link "Details" [ref=e479] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e480]
+              - text: Details
+        - generic [ref=e485]:
+          - generic [ref=e486]: "07"
+          - heading "AI Chatbot System with RAG" [level=3] [ref=e487]
+          - paragraph [ref=e488]: Full-stack chatbot with React + Flask. Document ingestion for PDF, DOCX, TXT, images. SentenceTransformers embeddings on ChromaDB, Google Gemini API, real-time usage statistics dashboard.
+          - generic [ref=e489]:
+            - generic [ref=e490]: React
+            - generic [ref=e491]: Flask
+            - generic [ref=e492]: ChromaDB
+            - generic [ref=e493]: SentenceTransformers
+            - generic [ref=e494]: Google Gemini
+          - generic [ref=e495]:
+            - link "AI Chatbot System with RAG on GitHub" [ref=e496] [cursor=pointer]:
+              - /url: https://github.com/AliTahaEng/AI-Chatbot-System-with-RAG
+              - img [ref=e497]
+              - text: GitHub
+            - link "Details" [ref=e500] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e501]
+              - text: Details
+        - generic [ref=e506]:
+          - generic [ref=e507]: "08"
+          - heading "Deepfake Audio Detection" [level=3] [ref=e508]
+          - paragraph [ref=e509]: Graduation project — text-to-speech data augmentation + deep learning models classifying real versus synthetic audio with high accuracy using wav2vec and CNNs.
+          - generic [ref=e510]:
+            - generic [ref=e511]: PyTorch
+            - generic [ref=e512]: wav2vec
+            - generic [ref=e513]: CNNs
+            - generic [ref=e514]: Python
+          - generic [ref=e515]:
+            - link "Deepfake Audio Detection on GitHub" [ref=e516] [cursor=pointer]:
+              - /url: https://github.com/Mohamed-Emad1/Graduation-Project-CCE-2025
+              - img [ref=e517]
+              - text: GitHub
+            - link "Details" [ref=e520] [cursor=pointer]:
+              - /url: "#contact"
+              - img [ref=e521]
+              - text: Details
+        - generic [ref=e526]:
+          - generic [ref=e527]: "09"
+          - heading "Face Detection & Recognition System" [level=3] [ref=e528]
+          - paragraph [ref=e529]: AI models for accurate face detection and recognition using computer vision techniques. Robust performance across diverse lighting conditions and facial orientations.
+          - generic [ref=e530]:
+            - generic [ref=e531]: Computer Vision
+            - generic [ref=e532]: PyTorch
+            - generic [ref=e533]: OpenCV
+            - generic [ref=e534]: Python
+          - link "Details" [ref=e536] [cursor=pointer]:
+            - /url: "#contact"
+            - img [ref=e537]
+            - text: Details
+    - generic [ref=e543]:
+      - generic:
+        - paragraph: Background
+        - heading "Experience & Education" [level=2]
+      - generic [ref=e549]:
+        - img [ref=e552]
+        - generic [ref=e558]: May 2023 – Aug 2023
+        - generic [ref=e559]: AI Intern
+        - generic [ref=e560]: WE · Egypt
+        - list [ref=e562]:
+          - listitem [ref=e563]:
+            - generic [ref=e564]: ▸
+            - text: Contributed to production-oriented ML pipelines for telecom-scale datasets
+          - listitem [ref=e565]:
+            - generic [ref=e566]: ▸
+            - text: Hands-on data preprocessing, model training, and evaluation across NLP and CV tasks
+        - generic [ref=e567]:
+          - generic [ref=e568]: Python
+          - generic [ref=e569]: ML
+      - generic [ref=e574]:
+        - img [ref=e577]
+        - generic [ref=e581]: Aug 2023 – Oct 2023
+        - generic [ref=e582]: Front-End Developer Intern
+        - generic [ref=e583]: RMZTech · Egypt
+        - list [ref=e585]:
+          - listitem [ref=e586]:
+            - generic [ref=e587]: ▸
+            - text: Built and deployed a responsive multi-page website using Vue.js framework
+          - listitem [ref=e588]:
+            - generic [ref=e589]: ▸
+            - text: Optimized front-end performance and code maintainability following industry best practices
+        - generic [ref=e590]:
+          - generic [ref=e591]: Vue.js
+          - generic [ref=e592]: CSS
+      - generic [ref=e597]:
+        - generic [ref=e599]: ACTIVE
+        - img [ref=e602]
+        - generic [ref=e606]: Aug 2024 – Present
+        - generic [ref=e607]: AI Engineer
+        - generic [ref=e608]: Optimize AI · Doha, Qatar
+        - list [ref=e610]:
+          - listitem [ref=e611]:
+            - generic [ref=e612]: ▸
+            - text: Architected agentic and multi-agent systems with LangGraph and AutoGen — 8+ specialized agents, conditional routing, retry loops, and human-in-the-loop interrupts
+          - listitem [ref=e613]:
+            - generic [ref=e614]: ▸
+            - text: Designed Graph RAG pipelines combining Neo4j traversal, hybrid BM25 + BGE-M3 retrieval, and Self-RAG / CRAG quality loops for citation-backed answers
+          - listitem [ref=e615]:
+            - generic [ref=e616]: ▸
+            - text: Built end-to-end MLOps with MLflow, Triton, and a unified Prometheus / Grafana / Loki / Tempo observability stack across 13+ microservices
+          - listitem [ref=e617]:
+            - generic [ref=e618]: ▸
+            - text: Engineered real-time Speech-to-Speech platforms with full STT → LLM → TTS streaming, barge-in detection, and Twilio telephony integration
+        - generic [ref=e619]:
+          - generic [ref=e620]: AutoGen
+          - generic [ref=e621]: RAG
+          - generic [ref=e622]: MLOps
+      - img [ref=e626]
+    - generic [ref=e650]:
+      - heading "Education" [level=3] [ref=e651]:
+        - img [ref=e653]
+        - text: Education
+      - generic [ref=e656]:
+        - generic [ref=e657]:
+          - generic [ref=e658]:
+            - heading "B.Eng. Computers & Communications Engineering" [level=4] [ref=e659]
+            - paragraph [ref=e660]: Alexandria University
+          - generic [ref=e661]: Sep 2020 – Jul 2025
+        - generic [ref=e663]: GPA 3.2 / 4.0
+        - paragraph [ref=e664]: "Graduation Project: Deepfake Audio Detection — wav2vec + CNN classifier with TTS-based data augmentation. Co-authored IEEE-published research on Arab Twitter sentiment analysis during the Russo-Ukrainian War."
+    - generic [ref=e667]:
+      - generic [ref=e668]:
+        - paragraph [ref=e669]: Learning
+        - heading "Certifications" [level=2] [ref=e670]
+      - generic [ref=e671]:
+        - link "🤖 Supervised Learning, Machine Learning Specialization Coursera · DeepLearning.AI" [ref=e672] [cursor=pointer]:
+          - /url: https://www.coursera.org/account/accomplishments/specialization/VG78BC8FRAF9
+          - generic [ref=e673]: 🤖
+          - generic [ref=e674]:
+            - heading "Supervised Learning, Machine Learning Specialization" [level=3] [ref=e675]
+            - paragraph [ref=e676]: Coursera · DeepLearning.AI
+          - img [ref=e677]
+        - link "📊 Google Data Analysis Certificate Coursera · Google" [ref=e681] [cursor=pointer]:
+          - /url: https://www.coursera.org/account/accomplishments/verify/37D3L2XJPFPU
+          - generic [ref=e682]: 📊
+          - generic [ref=e683]:
+            - heading "Google Data Analysis Certificate" [level=3] [ref=e684]
+            - paragraph [ref=e685]: Coursera · Google
+          - img [ref=e686]
+        - link "🧠 Deep Learning Specialization Coursera · DeepLearning.AI" [ref=e690] [cursor=pointer]:
+          - /url: https://www.coursera.org/account/accomplishments/verify/PZFHRRDQHFX8
+          - generic [ref=e691]: 🧠
+          - generic [ref=e692]:
+            - heading "Deep Learning Specialization" [level=3] [ref=e693]
+            - paragraph [ref=e694]: Coursera · DeepLearning.AI
+          - img [ref=e695]
+        - link "⚡ Advanced Learning Algorithms Coursera · DeepLearning.AI" [ref=e699] [cursor=pointer]:
+          - /url: https://www.coursera.org/account/accomplishments/verify/TFGD9EXNRCQS
+          - generic [ref=e700]: ⚡
+          - generic [ref=e701]:
+            - heading "Advanced Learning Algorithms" [level=3] [ref=e702]
+            - paragraph [ref=e703]: Coursera · DeepLearning.AI
+          - img [ref=e704]
+    - generic [ref=e710]:
+      - generic [ref=e711]:
+        - paragraph [ref=e712]: Research
+        - heading "Publication" [level=2] [ref=e713]
+      - 'link "IEEE Xplore Arab Twitter Reactions to the Russo-Ukrainian War: Semi-Supervised Learning for Sentiment Analysis and Topic Modeling Co-authored published research analyzing Arab Twitter reactions at scale using semi-supervised NLP — sentiment classification, topic discovery, and large-scale social media data analysis. NLP Sentiment Analysis Topic Modeling Semi-Supervised Learning Social Media View on IEEE Xplore" [ref=e714] [cursor=pointer]':
+        - /url: https://ieeexplore.ieee.org/document/10753204
+        - generic [ref=e715]:
+          - img [ref=e717]
+          - generic [ref=e719]: IEEE Xplore
+        - 'heading "Arab Twitter Reactions to the Russo-Ukrainian War: Semi-Supervised Learning for Sentiment Analysis and Topic Modeling" [level=3] [ref=e720]'
+        - paragraph [ref=e721]: Co-authored published research analyzing Arab Twitter reactions at scale using semi-supervised NLP — sentiment classification, topic discovery, and large-scale social media data analysis.
+        - generic [ref=e722]:
+          - generic [ref=e723]: NLP
+          - generic [ref=e724]: Sentiment Analysis
+          - generic [ref=e725]: Topic Modeling
+          - generic [ref=e726]: Semi-Supervised Learning
+          - generic [ref=e727]: Social Media
+        - generic [ref=e728]:
+          - img [ref=e729]
+          - text: View on IEEE Xplore
+        - img [ref=e734]
+    - generic [ref=e740]:
+      - generic [ref=e741]:
+        - paragraph [ref=e742]: Contact
+        - heading "Let's Work Together" [level=2] [ref=e743]
+        - paragraph [ref=e744]: I'm currently open to new opportunities and interesting projects. Whether you have a question, a collaboration idea, or just want to say hi — my inbox is always open.
+        - generic [ref=e745]:
+          - img [ref=e746]
+          - generic [ref=e749]: Alexandria, Egypt
+          - generic [ref=e750]: Available for hire
+      - generic [ref=e752]:
+        - link "Email alitahaibrahim515@gmail.com Best for project inquiries" [ref=e753] [cursor=pointer]:
+          - /url: mailto:alitahaibrahim515@gmail.com
+          - img [ref=e755]
+          - generic [ref=e758]:
+            - paragraph [ref=e759]: Email
+            - paragraph [ref=e760]: alitahaibrahim515@gmail.com
+            - paragraph [ref=e761]: Best for project inquiries
+        - link "Phone +201080929617 For direct conversation" [ref=e762] [cursor=pointer]:
+          - /url: tel:+201080929617
+          - img [ref=e764]
+          - generic [ref=e766]:
+            - paragraph [ref=e767]: Phone
+            - paragraph [ref=e768]: "+201080929617"
+            - paragraph [ref=e769]: For direct conversation
+        - link "LinkedIn Ali Taha Ibrahim Connect professionally" [ref=e770] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/ali-taha-5841b2285/
+          - img [ref=e772]
+          - generic [ref=e776]:
+            - paragraph [ref=e777]: LinkedIn
+            - paragraph [ref=e778]: Ali Taha Ibrahim
+            - paragraph [ref=e779]: Connect professionally
+        - link "GitHub AliTahaEng See all my code" [ref=e780] [cursor=pointer]:
+          - /url: https://github.com/AliTahaEng
+          - img [ref=e782]
+          - generic [ref=e785]:
+            - paragraph [ref=e786]: GitHub
+            - paragraph [ref=e787]: AliTahaEng
+            - paragraph [ref=e788]: See all my code
+      - generic [ref=e789]: Built with React · Three.js · Framer Motion · TailwindCSS · Ali Taha Ibrahim © 2026

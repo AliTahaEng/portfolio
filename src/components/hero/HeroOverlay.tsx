@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { ChevronDown, Github, Linkedin, Mail, MapPin } from 'lucide-react'
 import { PERSON } from '../../data/portfolio'
 
-const CHIPS = ['Multi-Agent Systems', 'RAG', 'MLOps', 'LLMs', 'Computer Vision']
+const CHIPS = ['LangGraph', 'Graph RAG', 'Multi-Agent', 'MLOps', 'Next.js 14', 'Knowledge Graphs']
 
 const chip = (i: number) => ({
   hidden: { opacity: 0, y: 16, scale: 0.9 },

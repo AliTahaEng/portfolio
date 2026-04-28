@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { useInView } from '../../hooks/useInView'
 import { PERSON } from '../../data/portfolio'
-import { Github, Linkedin, Mail, MapPin } from 'lucide-react'
+import { Github, Linkedin, Mail, MapPin, Phone } from 'lucide-react'
 
 const LINKS = [
   {
@@ -12,6 +12,15 @@ const LINKS = [
     color: '#22d3ee',
     glow: 'rgba(6,182,212,0.3)',
     desc: 'Best for project inquiries',
+  },
+  {
+    Icon: Phone,
+    label: 'Phone',
+    value: PERSON.phone,
+    href: `tel:${PERSON.phone}`,
+    color: '#34d399',
+    glow: 'rgba(16,185,129,0.3)',
+    desc: 'For direct conversation',
   },
   {
     Icon: Linkedin,
@@ -65,7 +74,7 @@ export function ContactSection() {
           </div>
         </motion.div>
 
-        <div className="grid sm:grid-cols-3 gap-4 mb-12">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
           {LINKS.map(({ Icon, label, value, href, color, glow, desc }, i) => (
             <motion.a
               key={label}
@@ -107,7 +116,7 @@ export function ContactSection() {
           className="text-center text-slate-600 text-xs"
         >
           <div className="h-px bg-gradient-to-r from-transparent via-indigo-500/20 to-transparent mb-8" />
-          Built with React · Three.js · Framer Motion · TailwindCSS &nbsp;·&nbsp; Ali Taha Ibrahim © 2025
+          Built with React · Three.js · Framer Motion · TailwindCSS &nbsp;·&nbsp; Ali Taha Ibrahim © 2026
         </motion.div>
       </div>
     </section>

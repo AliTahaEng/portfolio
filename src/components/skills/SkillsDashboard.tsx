@@ -26,20 +26,34 @@ const CATEGORY_ICONS: Record<string, LucideIcon> = {
 // ─── Devicon class map ────────────────────────────────────────────────────────
 
 const DEVICON_MAP: Record<string, string> = {
-  'Python':     'devicon-python-plain',
-  'JavaScript': 'devicon-javascript-plain',
-  'HTML':       'devicon-html5-plain',
-  'CSS':        'devicon-css3-plain',
-  'Java':       'devicon-java-plain',
-  'C':          'devicon-c-plain',
-  'PyTorch':    'devicon-pytorch-plain',
-  'React':      'devicon-react-original',
-  'Vue.js':     'devicon-vuejs-plain',
-  'Flask':      'devicon-flask-original',
-  'Docker':     'devicon-docker-plain',
-  'Git':        'devicon-git-plain',
-  'PostgreSQL': 'devicon-postgresql-plain',
-  'MySQL':      'devicon-mysql-plain',
+  'Python':      'devicon-python-plain',
+  'TypeScript':  'devicon-typescript-plain',
+  'JavaScript':  'devicon-javascript-plain',
+  'HTML':        'devicon-html5-plain',
+  'CSS':         'devicon-css3-plain',
+  'Java':        'devicon-java-plain',
+  'C':           'devicon-c-plain',
+  'PyTorch':     'devicon-pytorch-plain',
+  'React':       'devicon-react-original',
+  'Next.js 14':  'devicon-nextjs-plain',
+  'Vue.js':      'devicon-vuejs-plain',
+  'Flask':       'devicon-flask-original',
+  'FastAPI':     'devicon-fastapi-plain',
+  'Node.js':     'devicon-nodejs-plain',
+  'Express.js':  'devicon-express-original',
+  'Expo':        'devicon-expo-original',
+  'TailwindCSS': 'devicon-tailwindcss-plain',
+  'Docker':      'devicon-docker-plain',
+  'Git':         'devicon-git-plain',
+  'Kafka':       'devicon-apachekafka-original',
+  'Prometheus':  'devicon-prometheus-original',
+  'Grafana':     'devicon-grafana-original',
+  'PostgreSQL':  'devicon-postgresql-plain',
+  'MySQL':       'devicon-mysql-plain',
+  'Neo4j':       'devicon-neo4j-plain',
+  'Supabase':    'devicon-supabase-plain',
+  'Redis':       'devicon-redis-plain',
+  'AWS S3':      'devicon-amazonwebservices-plain-wordmark',
 }
 
 // ─── Custom SVG icons for AI/abstract skills ──────────────────────────────────
@@ -55,6 +69,85 @@ function SkillSvg({ name, color }: { name: string; color: string }) {
           <circle cx="19" cy="18" r="2"   stroke={color} strokeWidth="1.4" />
           <line x1="12" y1="8.5" x2="5"  y2="16" {...s} />
           <line x1="12" y1="8.5" x2="19" y2="16" {...s} />
+        </svg>
+      )
+    case 'LangGraph':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <circle cx="6"  cy="6"  r="2" stroke={color} strokeWidth="1.4" />
+          <circle cx="18" cy="6"  r="2" stroke={color} strokeWidth="1.4" />
+          <circle cx="12" cy="13" r="2.2" fill={color} />
+          <circle cx="6"  cy="20" r="2" stroke={color} strokeWidth="1.4" />
+          <circle cx="18" cy="20" r="2" stroke={color} strokeWidth="1.4" />
+          <line x1="7"  y1="7"  x2="11" y2="11.5" {...s} />
+          <line x1="17" y1="7"  x2="13" y2="11.5" {...s} />
+          <line x1="11" y1="14.5" x2="7"  y2="18.5" {...s} />
+          <line x1="13" y1="14.5" x2="17" y2="18.5" {...s} />
+        </svg>
+      )
+    case 'LangChain':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <ellipse cx="8"  cy="12" rx="5" ry="3.5" stroke={color} strokeWidth="1.4" />
+          <ellipse cx="16" cy="12" rx="5" ry="3.5" stroke={color} strokeWidth="1.4" />
+        </svg>
+      )
+    case 'LangSmith':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <circle cx="11" cy="11" r="6" stroke={color} strokeWidth="1.4" />
+          <line x1="15.5" y1="15.5" x2="20" y2="20" {...s} strokeWidth="1.6" />
+          <circle cx="11" cy="11" r="2" fill={color} />
+        </svg>
+      )
+    case 'Graph RAG':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <circle cx="6"  cy="7"  r="1.7" fill={color} />
+          <circle cx="18" cy="7"  r="1.7" stroke={color} strokeWidth="1.3" />
+          <circle cx="12" cy="13" r="1.7" stroke={color} strokeWidth="1.3" />
+          <circle cx="6"  cy="19" r="1.7" stroke={color} strokeWidth="1.3" />
+          <circle cx="18" cy="19" r="1.7" fill={color} />
+          <line x1="7" y1="8"  x2="11" y2="12" {...s} />
+          <line x1="17" y1="8" x2="13" y2="12" {...s} />
+          <line x1="11" y1="14" x2="7"  y2="18" {...s} />
+          <line x1="13" y1="14" x2="17" y2="18" {...s} />
+          <line x1="7" y1="7"  x2="17" y2="7"  {...s} opacity="0.5" />
+        </svg>
+      )
+    case 'CRAG / Self-RAG':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <path d="M5 12a7 7 0 0114-1" stroke={color} strokeWidth="1.4" fill="none" />
+          <path d="M19 12a7 7 0 01-14 1" stroke={color} strokeWidth="1.4" fill="none" />
+          <polyline points="16,7 19,11 15,12" {...s} fill="none" />
+          <polyline points="8,17 5,13 9,12"   {...s} fill="none" />
+        </svg>
+      )
+    case 'Knowledge Graphs':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="2.5" fill={color} />
+          <circle cx="4"  cy="6"  r="1.6" stroke={color} strokeWidth="1.3" />
+          <circle cx="20" cy="6"  r="1.6" stroke={color} strokeWidth="1.3" />
+          <circle cx="4"  cy="18" r="1.6" stroke={color} strokeWidth="1.3" />
+          <circle cx="20" cy="18" r="1.6" stroke={color} strokeWidth="1.3" />
+          <circle cx="12" cy="3"  r="1.4" stroke={color} strokeWidth="1.2" />
+          <circle cx="12" cy="21" r="1.4" stroke={color} strokeWidth="1.2" />
+          <line x1="6"  y1="7"  x2="10.2" y2="11" {...s} />
+          <line x1="18" y1="7"  x2="13.8" y2="11" {...s} />
+          <line x1="6"  y1="17" x2="10.2" y2="13" {...s} />
+          <line x1="18" y1="17" x2="13.8" y2="13" {...s} />
+          <line x1="12" y1="4.5" x2="12" y2="9.5" {...s} />
+          <line x1="12" y1="14.5" x2="12" y2="19.5" {...s} />
+        </svg>
+      )
+    case 'Hybrid Search':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <circle cx="10" cy="10" r="5" stroke={color} strokeWidth="1.4" />
+          <line x1="14" y1="14" x2="20" y2="20" {...s} strokeWidth="1.6" />
+          <line x1="3"  y1="20" x2="9"  y2="14" {...s} opacity="0.6" />
         </svg>
       )
     case 'RAG':
@@ -158,11 +251,73 @@ function SkillSvg({ name, color }: { name: string; color: string }) {
           <line x1="15"  y1="12"  x2="19.2" y2="12" stroke={color} strokeWidth="1.2" />
         </svg>
       )
-    case 'LangChain':
+    case 'Whisper':
       return (
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
-          <ellipse cx="8"  cy="12" rx="5" ry="3.5" stroke={color} strokeWidth="1.4" />
-          <ellipse cx="16" cy="12" rx="5" ry="3.5" stroke={color} strokeWidth="1.4" />
+          <line x1="3"  y1="12" x2="3"  y2="12" {...s} strokeWidth="1.6" />
+          <line x1="6"  y1="9"  x2="6"  y2="15" {...s} strokeWidth="1.6" />
+          <line x1="9"  y1="6"  x2="9"  y2="18" {...s} strokeWidth="1.6" />
+          <line x1="12" y1="3"  x2="12" y2="21" {...s} strokeWidth="1.7" />
+          <line x1="15" y1="6"  x2="15" y2="18" {...s} strokeWidth="1.6" />
+          <line x1="18" y1="9"  x2="18" y2="15" {...s} strokeWidth="1.6" />
+          <line x1="21" y1="11" x2="21" y2="13" {...s} strokeWidth="1.6" />
+        </svg>
+      )
+    case 'Silero VAD':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <rect x="9" y="3"  width="6" height="12" rx="3" stroke={color} strokeWidth="1.4" />
+          <path d="M5 11a7 7 0 0014 0" stroke={color} strokeWidth="1.4" fill="none" />
+          <line x1="12" y1="18" x2="12" y2="21" {...s} strokeWidth="1.5" />
+        </svg>
+      )
+    case 'MLflow':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" stroke={color} strokeWidth="1.3" />
+          <path d="M8 12l3 3 5-6" stroke={color} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        </svg>
+      )
+    case 'Triton':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L4 7l4 8 8 0 4-8z" stroke={color} strokeWidth="1.3" fill={`${color}10`} strokeLinejoin="round" />
+          <line x1="12" y1="15" x2="12" y2="22" {...s} strokeWidth="1.5" />
+          <path d="M9 22h6" {...s} strokeWidth="1.5" />
+        </svg>
+      )
+    case 'Loki':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <rect x="3" y="5" width="18" height="3" rx="1" stroke={color} strokeWidth="1.3" />
+          <rect x="3" y="10.5" width="18" height="3" rx="1" stroke={color} strokeWidth="1.3" />
+          <rect x="3" y="16" width="14" height="3" rx="1" stroke={color} strokeWidth="1.3" />
+        </svg>
+      )
+    case 'Tempo':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="20" x2="3"  y2="14" {...s} strokeWidth="2" />
+          <line x1="8" y1="20" x2="8"  y2="9"  {...s} strokeWidth="2" />
+          <line x1="13" y1="20" x2="13" y2="4"  {...s} strokeWidth="2" />
+          <line x1="18" y1="20" x2="18" y2="11" {...s} strokeWidth="2" />
+        </svg>
+      )
+    case 'CI/CD':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <path d="M5 12a7 7 0 0112-5" stroke={color} strokeWidth="1.4" fill="none" />
+          <polyline points="13,5 17,7 16,11" {...s} fill="none" />
+          <path d="M19 12a7 7 0 01-12 5" stroke={color} strokeWidth="1.4" fill="none" />
+          <polyline points="11,19 7,17 8,13" {...s} fill="none" />
+        </svg>
+      )
+    case 'LanceDB':
+      return (
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none">
+          <path d="M12 3l8 5-8 5-8-5z" stroke={color} strokeWidth="1.3" fill={`${color}20`} />
+          <path d="M4 13l8 5 8-5" stroke={color} strokeWidth="1.3" fill="none" opacity="0.7" />
+          <circle cx="12" cy="8" r="1.4" fill={color} />
         </svg>
       )
     case 'Deployment':

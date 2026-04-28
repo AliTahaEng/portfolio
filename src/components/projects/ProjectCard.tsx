@@ -13,25 +13,79 @@ type Project = {
 }
 
 const TECH_COLORS: Record<string, string> = {
+  // Languages / runtimes
   Python: '#3b82f6',
-  FastAPI: '#22d3ee',
-  AutoGen: '#818cf8',
-  'Azure OpenAI': '#60a5fa',
-  React: '#38bdf8',
   TypeScript: '#60a5fa',
+  'Node.js': '#4ade80',
+  Deno: '#e2e8f0',
+
+  // Web / mobile
+  React: '#38bdf8',
+  'Next.js 14': '#e2e8f0',
+  Expo: '#67e8f9',
+  Vue: '#34d399',
+  TailwindCSS: '#22d3ee',
+  Flask: '#94a3b8',
+  FastAPI: '#22d3ee',
+  'Express.js': '#a3e635',
+  WebSocket: '#34d399',
+
+  // Agentic / AI frameworks
+  LangGraph: '#818cf8',
+  AutoGen: '#818cf8',
+  LangSmith: '#fbbf24',
+  Whisper: '#e2e8f0',
+  'Silero VAD': '#67e8f9',
+  PyTorch: '#fb923c',
+  SentenceTransformers: '#c084fc',
+  wav2vec: '#fb7185',
+  CNNs: '#f472b6',
+  OpenCV: '#60a5fa',
+  'Computer Vision': '#22d3ee',
+
+  // LLM / API providers
+  'Anthropic Claude': '#f59e0b',
+  'Azure OpenAI': '#60a5fa',
+  'Google Gemini': '#4ade80',
+  Twilio: '#f87171',
+  Tavily: '#a3e635',
+  'FHIR R4': '#fb7185',
+  'WhatsApp Web.js': '#4ade80',
+
+  // Models / retrieval
+  YOLOv8: '#fbbf24',
+  ViT: '#c084fc',
+  EfficientAD: '#67e8f9',
+  'BGE-M3': '#f472b6',
+  'Cross-Encoder': '#fb7185',
+
+  // MLOps / event / observability
+  Docker: '#22d3ee',
+  Triton: '#a3e635',
+  MLflow: '#60a5fa',
+  Kafka: '#fb923c',
+  Avro: '#fb7185',
+  Prometheus: '#fb923c',
+  Grafana: '#f59e0b',
+  Sentry: '#a78bfa',
+  Vitest: '#fbbf24',
+  Turborepo: '#fb7185',
+
+  // Backend / payments / infra
+  SQLAlchemy: '#fca5a5',
+  Stripe: '#818cf8',
+  'Web Audio API': '#34d399',
+
+  // Data / cloud
   PostgreSQL: '#a78bfa',
   Redis: '#f87171',
-  Docker: '#22d3ee',
-  WebSocket: '#34d399',
-  Twilio: '#f59e0b',
-  'Node.js': '#4ade80',
-  'Express.js': '#a3e635',
-  PyTorch: '#fb923c',
-  'Google Gemini': '#4ade80',
   ChromaDB: '#c084fc',
-  Flask: '#94a3b8',
-  Vue: '#34d399',
-  Whisper: '#e2e8f0',
+  Neo4j: '#34d399',
+  LanceDB: '#a78bfa',
+  Supabase: '#4ade80',
+  Upstash: '#f87171',
+  SQLite: '#60a5fa',
+  'AWS S3': '#fb923c',
 }
 
 function getTechColor(tech: string) {

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Taha Ibrahim — AI Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --ink: #3A2415;
+      /* warm espresso for headers & strong text */
+      --body: #2E2823;
+      /* warm near-black for body */
+      --muted: #8A7E72;
+      /* warm taupe-gray for secondary info */
+      --rule: #C9B89C;
+      /* warm sand for hard rules */
+      --rule-soft: #EAE0CC;
+      /* very soft warm rule */
+      --bg: #FDFBF6;
+      /* very light warm off-white, near white */
+      --accent: #6F3A1C;
+      /* rich warm brown for hover/links if needed */
+    }
+
+    html,
+    body {
+      background: #f6f4ee;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      color: var(--body);
+      font-size: 10.5pt;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 24px auto;
+      padding: 18mm 20mm;
+      background: var(--bg);
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      page-break-after: always;
+    }
+
+    .page:last-child {
+      page-break-after: auto;
+    }
+
+    /* ============ HEADER ============ */
+    .header {
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: 26pt;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 12pt;
+      font-weight: 500;
+      color: var(--body);
+      margin-bottom: 10px;
+    }
+
+    .contact {
+      font-size: 9.5pt;
+      color: var(--muted);
+      line-height: 1.5;
+      white-space: nowrap;
+    }
+
+    .contact a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    .contact .sep {
+      margin: 0 5px;
+      color: var(--rule);
+    }
+
+    /* ============ SECTIONS ============ */
+    section {
+      margin-bottom: 18px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding-bottom: 5px;
+      border-bottom: 1.5px solid var(--ink);
+      margin-bottom: 10px;
+    }
+
+    /* ============ SUMMARY ============ */
+    .summary {
+      font-size: 10.5pt;
+      line-height: 1.6;
+      color: var(--body);
+      text-align: justify;
+    }
+
+    .summary b {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* ============ ENTRY ============ */
+    .entry {
+      margin-bottom: 14px;
+      page-break-inside: avoid;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+      gap: 14px;
+    }
+
+    .entry-title {
+      font-size: 11pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-meta {
+      font-size: 10pt;
+      color: var(--muted);
+      font-weight: 400;
+      white-space: nowrap;
+    }
+
+    .entry-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 10pt;
+      color: var(--body);
+      margin-bottom: 4px;
+      gap: 14px;
+    }
+
+    .entry-sub .role {
+      font-weight: 500;
+      font-style: italic;
+    }
+
+    .entry-sub .loc {
+      color: var(--muted);
+      font-size: 9.5pt;
+      white-space: nowrap;
+    }
+
+    .entry-desc {
+      font-size: 10.3pt;
+      color: var(--body);
+      margin-bottom: 4px;
+      line-height: 1.55;
+    }
+
+    ul {
+      margin: 4px 0 0 0;
+      padding-left: 18px;
+      list-style-type: disc;
+    }
+
+    ul li {
+      margin-bottom: 3px;
+      color: var(--body);
+      font-size: 10.3pt;
+      line-height: 1.55;
+      padding-left: 2px;
+    }
+
+    ul li::marker {
+      color: var(--ink);
+    }
+
+    ul li b {
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* ============ TECH ============ */
+    .tech {
+      font-size: 9.8pt;
+      color: var(--muted);
+      margin-top: 4px;
+      line-height: 1.5;
+    }
+
+    .tech b {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* ============ SKILLS ============ */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skills-table tr {
+      border-bottom: 1px solid var(--rule-soft);
+    }
+
+    .skills-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .skills-table td {
+      padding: 7px 0;
+      vertical-align: top;
+      font-size: 10.3pt;
+      line-height: 1.55;
+    }
+
+    .skills-table td.cat {
+      width: 165px;
+      font-weight: 600;
+      color: var(--ink);
+      padding-right: 16px;
+    }
+
+    .skills-table td.list {
+      color: var(--body);
+    }
+
+    /* ============ TWO-COLUMN ============ */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 32px;
+    }
+
+    .col-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    /* ============ PRINT ============ */
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+
+      html,
+      body {
+        background: var(--bg);
+      }
+
+      .page {
+        margin: 0;
+        box-shadow: none;
+        page-break-after: always;
+      }
+
+      a {
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============ PAGE 1 ============ -->
+  <div class="page">
+
+    <header class="header">
+      <h1>Ali Taha Ibrahim</h1>
+      <div class="subtitle">AI Engineer &nbsp;·&nbsp; Full-Stack Developer</div>
+      <div class="contact">
+        Alexandria, Egypt
+        <span class="sep">|</span>
+        <a href="tel:+201080929617">+201080929617</a>
+        <span class="sep">|</span>
+        <a href="mailto:alitahaibrahim515@gmail.com">alitahaibrahim515@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/ali-taha-5841b2285/">LinkedIn</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/AliTahaEng">GitHub</a>
+        <span class="sep">|</span>
+        <a href="https://portfolio-ten-mauve-59.vercel.app/">Portfolio</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        AI Engineer with 2+ years shipping <b>production-grade agentic systems and MLOps platforms</b> across medical,
+        industrial and conversational domains. Specialized in advanced <b>RAG architectures (Graph RAG, CRAG,
+          Self-RAG)</b> and <b>LangGraph-orchestrated multi-agent workflows</b> backed by Neo4j knowledge graphs and
+        event-driven Kafka pipelines. Equally fluent across the full stack — delivering Next.js 14, Expo React Native
+        and FastAPI systems end-to-end with full observability. A proven track record turning complex AI research into
+        deployed, auditable products.
+      </p>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Optimize AI</span>
+          <span class="entry-meta">August 2024 – Present</span>
+        </div>
+        <div class="entry-sub">
+          <span class="role">AI Engineer</span>
+          <span class="loc">Doha, Qatar</span>
+        </div>
+        <ul>
+          <li>Architected <b>agentic and multi-agent systems</b> using LangGraph and Microsoft AutoGen, orchestrating 8+
+            specialized agents with conditional routing, retry loops, human-in-the-loop interrupts and parallel
+            execution branches.</li>
+          <li>Designed advanced <b>Graph RAG</b> pipelines combining Neo4j knowledge-graph traversal, hybrid BM25 +
+            dense (BGE-M3) retrieval and Self-RAG / CRAG quality assessment loops, delivering verifiable,
+            citation-backed answers in regulated domains.</li>
+          <li>Built end-to-end <b>MLOps</b> infrastructure with MLflow, Triton Inference Server and a unified Prometheus
+            / Grafana / Loki / Tempo observability stack across 13+ microservices.</li>
+          <li>Engineered <b>real-time Speech-to-Speech</b> platforms with full STT → LLM → TTS streaming pipelines,
+            barge-in detection, multi-turn state management and Twilio telephony integration.</li>
+          <li>Fine-tuned and deployed AI / ML models across NLP, computer vision and speech, owning model selection,
+            evaluation harnesses and production rollout strategy.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">RMZTech</span>
+          <span class="entry-meta">August – October 2023</span>
+        </div>
+        <div class="entry-sub">
+          <span class="role">Front-End Developer Intern</span>
+          <span class="loc">Egypt</span>
+        </div>
+        <ul>
+          <li>Built and deployed a responsive multi-page Vue.js website; optimized front-end performance and code
+            maintainability following industry best practices.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">WE — Telecom Egypt</span>
+          <span class="entry-meta">May – August 2023</span>
+        </div>
+        <div class="entry-sub">
+          <span class="role">AI Intern</span>
+          <span class="loc">Egypt</span>
+        </div>
+        <ul>
+          <li>Contributed to production-oriented ML pipelines covering data preprocessing, model training and evaluation
+            for telecom-scale datasets.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Alexandria University</span>
+          <span class="entry-meta">September 2020 – July 2025</span>
+        </div>
+        <div class="entry-sub">
+          <span class="role">B.Eng. Computers and Communications Engineering</span>
+          <span class="loc">GPA 3.2 / 4.0</span>
+        </div>
+        <div class="entry-desc">Graduation Project: <b>Deepfake Audio Detection</b> — wav2vec + CNN classifier with
+          TTS-based data augmentation.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <table class="skills-table">
+        <tr>
+          <td class="cat">AI / ML</td>
+          <td class="list">LLMs, Agentic Systems, Multi-Agent Systems, Graph RAG, CRAG, Self-RAG, Agentic RAG, Hybrid
+            Search, Reranking, Knowledge Graphs, Prompt Engineering, NLP, Computer Vision, YOLOv8, ViT, EfficientAD,
+            STT, TTS, VAD, Sentiment Analysis</td>
+        </tr>
+        <tr>
+          <td class="cat">Frameworks</td>
+          <td class="list">LangGraph, LangChain, LangSmith, Semantic Kernel, Microsoft AutoGen, MCP, PyTorch,
+            Transformers, SentenceTransformers, Whisper, Silero VAD, wav2vec, OpenCV</td>
+        </tr>
+        <tr>
+          <td class="cat">LLM APIs</td>
+          <td class="list">Anthropic Claude, Azure OpenAI, OpenAI GPT-4o, Google Gemini, Tavily, Twilio, FHIR R4</td>
+        </tr>
+        <tr>
+          <td class="cat">MLOps / DevOps</td>
+          <td class="list">Docker, Triton Inference Server, MLflow, Apache Kafka (Avro / Schema Registry), Celery,
+            Prometheus, Grafana, Loki, Tempo, CI/CD, Git, Turborepo, pnpm</td>
+        </tr>
+        <tr>
+          <td class="cat">Backend</td>
+          <td class="list">Python, FastAPI, Flask, Node.js, Express.js, Deno, SQLAlchemy, Alembic, Pydantic, JWT, Stripe
+            Connect, Supabase Edge Functions, SSE, WebSocket</td>
+        </tr>
+        <tr>
+          <td class="cat">Frontend / Mobile</td>
+          <td class="list">Next.js 14 (App Router, Server Actions, RSC), React 18, TypeScript, Vue.js, TailwindCSS,
+            TanStack Query, Zustand, Recharts, HTML Canvas, Web Audio API, Expo React Native SDK 51</td>
+        </tr>
+        <tr>
+          <td class="cat">Data / Cloud</td>
+          <td class="list">Neo4j, LanceDB, ChromaDB, PostgreSQL (pgvector, RLS, FTS), Supabase, Redis, Upstash, MySQL,
+            BM25, BGE-M3, Cross-Encoder Reranking, AWS S3, LocalStack, Sentry</td>
+        </tr>
+      </table>
+    </section>
+
+  </div>
+
+
+  <!-- ============ PAGE 2 ============ -->
+  <div class="page">
+
+    <section>
+      <h2>Projects</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Medical Autonomous Intelligence System (MAIS)</span>
+          <span class="entry-meta">Clinical AI Platform</span>
+        </div>
+        <div class="entry-desc">A clinical decision-support platform with knowledge-graph reasoning, hybrid retrieval
+          and tiered safety controls.</div>
+        <ul>
+          <li>Engineered a <b>13-node LangGraph agent graph</b> with conditional routing, CRAG retry loops, Self-RAG
+            fact-check loops and human-in-the-loop interrupts, enabling safe and auditable clinical decisions.</li>
+          <li>Built a 10-step ingestion pipeline using LLM-based entity and relationship extraction to populate a Neo4j
+            medical knowledge graph with Louvain community detection.</li>
+          <li>Implemented hybrid retrieval combining BM25, BGE-M3 dense embeddings (LanceDB) and MS MARCO cross-encoder
+            reranking via Reciprocal Rank Fusion (RRF).</li>
+          <li>Classified clinical actions into 3 safety tiers (auto-execute, human approval, mandatory escalation) with
+            an immutable PostgreSQL audit trail; deployed across 5 Docker services with FastAPI + SSE streaming and a
+            Next.js 14 clinician dashboard.</li>
+        </ul>
+        <div class="tech"><b>Stack:</b> LangGraph, Anthropic Claude, FastAPI, Next.js 14, Neo4j, LanceDB, PostgreSQL,
+          Redis, BGE-M3, BM25, Cross-Encoder, Tavily, Docker, LangSmith, FHIR R4, JWT</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Real-Time Speech-to-Speech Conversational AI</span>
+          <span class="entry-meta">Voice AI / Telephony</span>
+        </div>
+        <div class="entry-desc">Full STT → LLM → TTS streaming voice platform deployed as an intelligent restaurant
+          receptionist over web and phone.</div>
+        <ul>
+          <li>Streaming STT with <b>Whisper large-v3</b> on Triton Inference Server, paired with Silero VAD, noise
+            filtering and Automatic Gain Control (AGC) for low-latency, barge-in-aware conversation.</li>
+          <li>Multi-agent LLM orchestration via Microsoft AutoGen with concurrent tool execution and streaming responses
+            through Azure OpenAI; tool calls cover reservations, menu queries and live transfers.</li>
+          <li>Pluggable TTS layer (Kokoro, Qwen3-TTS) with sentence-level streaming and full Twilio telephony
+            integration for browser (WebSocket) and phone-call interactions.</li>
+        </ul>
+        <div class="tech"><b>Stack:</b> Python, FastAPI, WebSocket, Twilio, Microsoft AutoGen, Azure OpenAI, Whisper,
+          Silero VAD, PyTorch, Web Audio API, Docker</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">FactoryMind — Industrial Defect Detection MLOps Platform</span>
+          <span class="entry-meta">Event-Driven CV / MLOps</span>
+        </div>
+        <div class="entry-desc">Industrial inspection platform streaming live camera feeds through a 3-model CV ensemble
+          across 13 microservices with full observability.</div>
+        <ul>
+          <li><b>3-model CV ensemble</b> — YOLOv8 (detection), ViT (classification), EfficientAD (unsupervised anomaly
+            detection) — combined via configurable threshold-based voting.</li>
+          <li>Event-driven Kafka pipeline (Avro + Schema Registry): camera simulator → raw-inspections → inference
+            service → processed-results, with MLflow registry on S3 / LocalStack.</li>
+          <li>Full <b>Prometheus / Grafana / Loki / Tempo</b> observability stack across 13 services; preprocessed model
+            inputs persisted to S3 and streamed via FastAPI for pixel-accurate UI inspection.</li>
+          <li>Next.js 14 dashboard with real-time WebSocket feed and HTML Canvas bounding-box overlays graded by
+            confidence; async FastAPI backend with SQLAlchemy, Alembic, JWT.</li>
+        </ul>
+        <div class="tech"><b>Stack:</b> YOLOv8, ViT, EfficientAD, Kafka, Avro, FastAPI, SQLAlchemy, PostgreSQL, Redis,
+          S3 / LocalStack, MLflow, Prometheus, Grafana, Loki, Tempo, Next.js 14, Triton, Docker Compose</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">WhatsApp Multi-Agent AI Chatbot</span>
+          <span class="entry-meta">Conversational Platform</span>
+        </div>
+        <ul>
+          <li>Dual-layer architecture — <b>Node.js</b> drives WhatsApp via whatsapp-web.js over an STDIO inter-process
+            bridge; <b>Python AutoGen</b> hosts 4 specialized agents (Customer Support, Tech Support, Research,
+            Scheduler) selected through intent classification.</li>
+          <li>Full admin-control surface operable directly through WhatsApp commands — blacklist / whitelist, rate
+            limiting, manual override, per-agent toggles — plus an Express.js dashboard with real-time analytics and
+            error monitoring.</li>
+        </ul>
+        <div class="tech"><b>Stack:</b> Node.js, Python, Microsoft AutoGen, Azure OpenAI, WhatsApp-Web.js, Express.js,
+          PostgreSQL, SQLite, Intent Classification</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">AI Chatbot System with RAG Capabilities</span>
+          <span class="entry-meta">Full-Stack RAG</span>
+        </div>
+        <ul>
+          <li>Document ingestion pipeline supporting PDF, DOCX, TXT and image inputs with <b>SentenceTransformers</b>
+            embeddings stored in ChromaDB; conversation manager and live usage analytics on a React + Flask architecture
+            integrated with Google Gemini.</li>
+        </ul>
+        <div class="tech"><b>Stack:</b> React, Flask, ChromaDB, SentenceTransformers, Google Gemini</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Publications &amp; Certifications</h2>
+      <div class="two-col">
+        <div>
+          <div class="col-title">Publication</div>
+          <ul>
+            <li>Co-authored a published research paper analyzing Arab Twitter reactions to the Russo-Ukrainian War using
+              semi-supervised sentiment analysis and topic modeling techniques.</li>
+          </ul>
+        </div>
+        <div>
+          <div class="col-title">Certifications (Coursera)</div>
+          <ul>
+            <li>Deep Learning Specialization — DeepLearning.AI</li>
+            <li>Supervised Learning &amp; Advanced Learning Algorithms</li>
+            <li>Data Analysis — Authorized by Google</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+
+</html>

@@ -6,15 +6,15 @@ import { PERSON } from '../../data/portfolio'
 import { BrainCircuit, Layers, Cpu } from 'lucide-react'
 
 const STATS = [
-  { value: 1.5, suffix: '+', label: 'Years Experience', decimal: true },
-  { value: 8, suffix: '', label: 'Specialized Agents' },
-  { value: 6, suffix: '+', label: 'AI Projects Built' },
+  { value: 2, suffix: '+', label: 'Years Experience' },
+  { value: 13, suffix: '+', label: 'Microservices Shipped' },
+  { value: 9, suffix: '+', label: 'Production Projects' },
   { value: 1, suffix: '', label: 'IEEE Publication' },
 ]
 
-function StatCard({ value, suffix, label, decimal, inView }: typeof STATS[number] & { inView: boolean }) {
+function StatCard({ value, suffix, label, inView }: typeof STATS[number] & { inView: boolean }) {
   const ref = useRef<HTMLSpanElement>(null)
-  useCountUp(ref, value, inView, decimal)
+  useCountUp(ref, value, inView)
 
   return (
     <div className="text-center p-4">
@@ -27,9 +27,9 @@ function StatCard({ value, suffix, label, decimal, inView }: typeof STATS[number
 }
 
 const HIGHLIGHTS = [
-  { Icon: BrainCircuit, color: '#818cf8', title: 'Multi-Agent Architectures', desc: 'AutoGen-powered pipelines with 8 specialized agents handling planning, coding, testing, research, and deployment autonomously.' },
-  { Icon: Layers, color: '#22d3ee', title: 'RAG & LLM Systems', desc: 'Production RAG systems with ChromaDB, semantic chunking, and contextual retrieval. Fine-tuned prompts across GPT-4, Claude, and Gemini.' },
-  { Icon: Cpu, color: '#c084fc', title: 'MLOps & Deployment', desc: 'End-to-end ML pipelines: model versioning, monitoring, Docker containerization, and production deployments on cloud infrastructure.' },
+  { Icon: BrainCircuit, color: '#818cf8', title: 'LangGraph Multi-Agent Systems', desc: '13-node agent graphs with conditional routing, CRAG / Self-RAG retry loops, human-in-the-loop interrupts, and parallel execution branches across LangGraph and AutoGen.' },
+  { Icon: Layers, color: '#22d3ee', title: 'Graph RAG & Knowledge Graphs', desc: 'Neo4j-backed retrieval combining hybrid BM25 + BGE-M3 dense search with cross-encoder reranking via Reciprocal Rank Fusion — citation-backed answers in regulated domains.' },
+  { Icon: Cpu, color: '#c084fc', title: 'Production MLOps & Observability', desc: 'End-to-end pipelines on MLflow + Triton + Kafka, with a unified Prometheus / Grafana / Loki / Tempo stack across 13+ microservices and immutable PostgreSQL audit trails.' },
 ]
 
 export function AboutSection() {
